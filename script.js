@@ -48,22 +48,11 @@ const timer = setInterval(updateCountdown, 1000);
 
 const music = document.getElementById("weddingMusic");
 
-const musicButton = document.getElementById("musicButton");
+music.volume = 0.5;
 
-musicButton.addEventListener("click", function () {
-
-    if (music.paused) {
-
-        music.play();
-
-        musicButton.innerHTML = "⏸ Pause Music";
-
-    } else {
-
-        music.pause();
-
-        musicButton.innerHTML = "🎵 Play Music";
-
-    }
+window.addEventListener("load", function () {
+    music.play().catch(function () {
+        console.log("Browser requires user interaction to play music.");
+    });
 
 });

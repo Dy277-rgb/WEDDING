@@ -22,7 +22,7 @@ nav {
     justify-content: space-between;
     align-items: center;
 
-    padding: 20px 8%;
+    padding: 1px 8%;
 
     background: rgba(255, 255, 255, 0.95);
 
@@ -223,7 +223,7 @@ nav ul a:hover {
 
 .gallery-container img {
     width: 100%;
-    height: 580px;
+    height:100%;
 
     object-fit: cover;
 
