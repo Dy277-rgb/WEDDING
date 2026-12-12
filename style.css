@@ -1,0 +1,352 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+}
+/* 
+body {
+    background-image: url('assets/home.png');
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+} */
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 8%;
+
+    background: rgba(255, 255, 255, 0.95);
+
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    z-index: 1000;
+
+    box-sizing: border-box;
+}
+.logo {
+    font-family: 'Great Vibes', cursive;
+    font-size: 32px;
+    color: #bd9462;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #55443c;
+    font-size: 14px;
+}
+
+nav ul a:hover {
+    color: #bd9462;
+}
+
+/* Hero */
+
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.35)),
+        url('assets/background.png') no-repeat;
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+.hero-content h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 75px;
+    margin: 20px 0;
+}
+
+.hero-content h2 {
+    font-size: 45px;
+    font-weight: 400;
+}
+
+.hero-content h2 span {
+    color: #e5c18c;
+}
+
+.subtitle {
+    letter-spacing: 3px;
+}
+
+.date {
+    margin: 20px 0 30px;
+    letter-spacing: 3px;
+}
+
+/* Button */
+
+.btn {
+    display: inline-block;
+    background: #bd9462;
+    color: white;
+    padding: 13px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #987044;
+}
+
+/* Sections */
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+    color: #bd9462;
+}
+
+.description {
+    margin: 15px 0 40px;
+    color: #888;
+}
+
+/* Couple */
+
+.couple-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+.person img {
+    width: 230px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 150px 150px 10px 10px;
+}
+
+.person h2 {
+    margin-top: 20px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+}
+
+.person p {
+    color: #bd9462;
+}
+
+.heart {
+    color: #bd9462;
+    font-size: 50px;
+}
+
+/* Countdown */
+
+.countdown-section {
+    padding: 80px 20px;
+    text-align: center;
+    background: #f4e8dc;
+}
+
+.countdown-section h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #bd9462;
+}
+
+.countdown-section > p {
+    margin: 15px 0;
+}
+
+#countdown {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 40px 0;
+}
+
+.time-box {
+    background: white;
+    width: 110px;
+    padding: 20px 10px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.time-box span {
+    font-size: 35px;
+    color: #bd9462;
+    font-weight: 600;
+}
+
+.time-box p {
+    font-size: 13px;
+}
+
+/* Wedding Gallery */
+
+.gallery-container {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 15px;
+
+    max-width: 900px;
+
+    margin: 40px auto;
+}
+
+.gallery-container img {
+    width: 100%;
+    height: 580px;
+
+    object-fit: cover;
+
+    display: block;
+
+    border-radius: 10px;
+
+    transition: 0.4s ease;
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 600px) {
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-container img {
+        height: 250px;
+    }
+
+}
+
+.gallery-container img:hover {
+    transform: scale(1.03);
+}
+
+/* Location */
+
+.location-section h3 {
+    margin: 20px 0 10px;
+}
+
+.location-section iframe {
+    margin-top: 30px;
+    border-radius: 10px;
+}
+
+/* Footer */
+
+footer {
+    padding: 50px 20px;
+    text-align: center;
+    background: #55443c;
+    color: white;
+}
+
+footer h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: #e5c18c;
+    margin-bottom: 15px;
+}
+
+.copyright {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Music Button */
+
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    padding: 12px 20px;
+    background: #bd9462;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    z-index: 100;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero-content h1 {
+        font-size: 50px;
+    }
+
+    .hero-content h2 {
+        font-size: 30px;
+    }
+
+    .couple-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    #countdown {
+        gap: 8px;
+    }
+
+    .time-box {
+        width: 75px;
+        padding: 15px 5px;
+    }
+
+    .time-box span {
+        font-size: 25px;
+    }
+
+}
